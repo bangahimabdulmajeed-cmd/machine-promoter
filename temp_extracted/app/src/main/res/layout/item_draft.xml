@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingVertical="12dp">
+    <TextView android:id="@+id/tvDraftName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="16sp"/>
+    <TextView android:id="@+id/tvDraftCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" android:textSize="13sp" android:paddingVertical="4dp"/>
+    <TextView android:id="@+id/tvDraftMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:alpha="0.7" android:paddingBottom="6dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnShareWa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="WhatsApp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnShareTt" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="2dp" android:text="TikTok"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnShare" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginHorizontal="2dp" android:text="More"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnDelete" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Del"/>
+    </LinearLayout>
+</LinearLayout>

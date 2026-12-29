@@ -1,0 +1,4 @@
+-dontwarn okhttp3.**
+-keepattributes *Annotation*
+-keep class com.machinepromoter.Machine { *; }
+-keep class com.machinepromoter.Draft { *; }
